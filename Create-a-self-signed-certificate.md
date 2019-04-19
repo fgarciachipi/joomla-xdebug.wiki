@@ -3,3 +3,5 @@ Using OpenSSL in Windows:
 
 Download OpenSSL for Windows from here:
 https://slproweb.com/products/Win32OpenSSL.html
+
+![openssl](https://github.com/fgarciachipi/joomla-xdebug/wiki/images/openssl.png)
